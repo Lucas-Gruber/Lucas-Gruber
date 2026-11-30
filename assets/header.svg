@@ -1,0 +1,141 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1200 340">
+
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#142A46"/>
+      <stop offset="100%" stop-color="#1F4E99"/>
+    </linearGradient>
+
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44"
+            fill="none"
+            stroke="#90BFFF"
+            stroke-width="0.8"
+            opacity="0.10"/>
+    </pattern>
+
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity=".85"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <mask id="wave-mask">
+      <path fill="white"
+            d="M0 0H1200V310 C900 370 700 340 600 310 S200 270 0 310Z">
+        <animate
+          attributeName="d"
+          dur="8s"
+          repeatCount="indefinite"
+          values="
+            M0 0H1200V310 C900 370 700 340 600 310 S200 270 0 310Z;
+            M0 0H1200V290 C900 260 700 280 600 310 S200 350 0 290Z;
+            M0 0H1200V310 C900 370 700 340 600 310 S200 270 0 310Z"
+        />
+      </path>
+    </mask>
+  </defs>
+
+  <g mask="url(#wave-mask)">
+
+    <!-- Background -->
+    <rect width="1200" height="340" fill="url(#background)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+
+    <!-- Circuit lines -->
+    <g fill="none" stroke="#78B4FF" stroke-width="1.5" opacity=".25">
+      <path d="M0 80H110L175 145H230"/>
+      <path d="M0 210H65L145 290H285"/>
+      <path d="M1200 80H1090L1020 150H965"/>
+      <path d="M1200 210H1130L1075 265H990"/>
+    </g>
+
+    <!-- Circuit nodes -->
+    <g fill="#78B4FF" opacity=".4">
+      <circle cx="110" cy="80" r="5"/>
+      <circle cx="230" cy="145" r="5"/>
+      <circle cx="65" cy="210" r="5"/>
+      <circle cx="285" cy="290" r="5"/>
+      <circle cx="1090" cy="80" r="5"/>
+      <circle cx="965" cy="150" r="5"/>
+      <circle cx="1130" cy="210" r="5"/>
+      <circle cx="990" cy="265" r="5"/>
+    </g>
+
+    <!-- Animated data signals -->
+    <g>
+      <circle r="18" fill="url(#glow)">
+        <animateMotion
+          dur="5s"
+          repeatCount="indefinite"
+          path="M0 80H110L175 145H230"/>
+      </circle>
+
+      <circle r="18" fill="url(#glow)">
+        <animateMotion
+          dur="7s"
+          repeatCount="indefinite"
+          path="M285 290H145L65 210H0"/>
+      </circle>
+
+      <circle r="18" fill="url(#glow)">
+        <animateMotion
+          dur="6s"
+          repeatCount="indefinite"
+          path="M1200 80H1090L1020 150H965"/>
+      </circle>
+
+      <circle r="18" fill="url(#glow)">
+        <animateMotion
+          dur="8s"
+          repeatCount="indefinite"
+          path="M990 265H1075L1130 210H1200"/>
+      </circle>
+    </g>
+
+    <!-- Secondary animated wave -->
+    <path fill="#0D1117" opacity=".45"
+          d="M0 290 C300 250 400 340 600 300 S1000 260 1200 300V340H0Z">
+      <animate
+        attributeName="d"
+        dur="10s"
+        repeatCount="indefinite"
+        values="
+          M0 290 C300 250 400 340 600 300 S1000 260 1200 300V340H0Z;
+          M0 310 C300 350 400 260 600 290 S1000 340 1200 270V340H0Z;
+          M0 290 C300 250 400 340 600 300 S1000 260 1200 300V340H0Z"
+      />
+    </path>
+
+    <!-- Typography -->
+    <text x="600" y="67"
+          text-anchor="middle"
+          font-family="monospace"
+          font-size="15"
+          letter-spacing="5"
+          fill="#89BAFF">
+      DESIGN · DEVELOP · DEPLOY
+    </text>
+
+    <text x="600" y="165"
+          text-anchor="middle"
+          font-family="Inter, Segoe UI, Arial, sans-serif"
+          font-size="76"
+          font-weight="700"
+          fill="#F0F6FC">
+      Lucas Gruber
+    </text>
+
+    <text x="600" y="218"
+          text-anchor="middle"
+          font-family="Inter, Segoe UI, Arial, sans-serif"
+          font-size="23"
+          letter-spacing="1.5"
+          fill="#BBD5F7">
+      Software Development &amp; Infrastructure
+    </text>
+
+  </g>
+</svg>
