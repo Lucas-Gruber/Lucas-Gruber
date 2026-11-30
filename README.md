@@ -1,23 +1,159 @@
-<a href="https://app.daily.dev/Blizii"><img src="https://api.daily.dev/devcards/090123aa16cb4d9eb45d1f1cc91c3c7e.png?r=rh3" width="250" align="right" alt="Thomas-Blakeney's Dev Card"/></a>
 
-# Hello there 👋
+<div align="center">
 
-# 💫About Me :
-- 🔭 I’m currently working on a new Website Project
-<!--- 🌱 I’m currently learning NextJS/React -->
-- 📫 How to reach me: Email: lucas@cyberca.de
+<img width="100%" src="./assets/header.svg" alt="Lucas Gruber" />
 
-# 💻Tech Stack
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=material-ui&logoColor=white) ![NuxtJS](https://img.shields.io/badge/Nuxt-black?style=for-the-badge&logo=nuxt.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white) ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=AEDDFF) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobeillustrator-%23FF9A00.svg?style=for-the-badge&logo=adobeillustrator&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-# 📊GitHub Stats :
-![](https://github-readme-stats.vercel.app/api?username=lucas-gruber&theme=react&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=lucas-gruber&theme=react&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=lucas-gruber&theme=react&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&height=45&lines=Building+software+that+matters.;Engineering+reliable+infrastructure.;Automate+everything." alt="Typing SVG" />
 
-[ ] empty
-[x] checkedt
+<p>
+  Open Source · Cloud Native · Self-Hosting
+</p>
 
-<!--
-### 😂Random Dev Meme
-<img src="https://random-memer.herokuapp.com/" width="512px"/>
--->
+<a href="mailto:lucas@cyberca.de"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=maildotru&logoColor=58A6FF" alt="Email" /></a>
+<a href="https://github.com/Lucas-Gruber?tab=repositories"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="GitHub" /></a>
+
+</div>
+
+
+
+## About me
+
+I'm passionate about the intersection of software development,
+IT infrastructure and automation.
+
+I build modern applications with a strong focus on usability,
+clean architecture and self-hosted infrastructure.
+
+- Engineering scalable and reliable infrastructure.
+- Building modern desktop and web applications.
+- Automating deployments and operational workflows.
+- Exploring cloud-native technologies and distributed systems.
+- Creating tools that make everyday life a little easier.
+
+> I believe great software should be powerful under the hood
+> and effortless to use on the surface.
+
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Noryn](https://github.com/Lucas-Gruber/noryn)
+
+**Your servers. One workspace.**
+
+A unified desktop workspace for SSH, RDP, SFTP and
+remote file management with collaborative workspaces.
+
+![Stars](https://img.shields.io/github/stars/Lucas-Gruber/noryn?style=flat-square&color=1F6FEB&label=Stars)
+![Release](https://img.shields.io/github/v/release/Lucas-Gruber/noryn?style=flat-square&color=1F6FEB)
+
+</td>
+<td width="50%" valign="top">
+
+### [Veyra](https://github.com/Lucas-Gruber/Veyra)
+
+**Your vault. One shortcut away.**
+
+A Linux-first, keyboard-first Vaultwarden client
+built with Tauri, Rust, Nuxt and Vue.
+
+![Stars](https://img.shields.io/github/stars/Lucas-Gruber/Veyra?style=flat-square&color=1F6FEB&label=Stars)
+![Release](https://img.shields.io/github/v/release/Lucas-Gruber/Veyra?style=flat-square&color=1F6FEB)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Orvyn](https://github.com/Lucas-Gruber/orvyn)
+
+**Your knowledge. Organized.**
+
+A self-hosted workspace for connected documents,
+databases and visual thinking.
+
+![Stars](https://img.shields.io/github/stars/Lucas-Gruber/orvyn?style=flat-square&color=1F6FEB&label=Stars)
+![Release](https://img.shields.io/github/v/release/Lucas-Gruber/orvyn?style=flat-square&color=1F6FEB)
+
+</td>
+<td width="50%" valign="top">
+
+### [Mise](https://github.com/Lucas-Gruber/Mise)
+
+**Recipes, reimagined.**
+
+A self-hosted recipe library with collaborative
+cookbooks, PWA support and MCP integration.
+
+![Stars](https://img.shields.io/github/stars/Lucas-Gruber/Mise?style=flat-square&color=1F6FEB&label=Stars)
+![Status](https://img.shields.io/badge/Status-Pre--release-1F6FEB?style=flat-square)
+
+</td>
+</tr>
+</table>
+
+## Technology & tools
+
+### Infrastructure & DevOps
+
+[![Infrastructure](https://skillicons.dev/icons?i=linux,kubernetes,docker,ansible,gitlab,github,githubactions,prometheus,grafana&theme=dark)](https://skillicons.dev)
+
+![Proxmox](https://img.shields.io/badge/Proxmox-0D1117?style=flat-square&logo=proxmox&logoColor=E57000)
+![Rancher](https://img.shields.io/badge/Rancher-0D1117?style=flat-square&logo=rancher&logoColor=0075A8)
+![Helm](https://img.shields.io/badge/Helm-0D1117?style=flat-square&logo=helm&logoColor=58A6FF)
+
+### Software development
+
+[![Development](https://skillicons.dev/icons?i=ts,js,nuxtjs,vue,rust,tauri,nodejs,tailwind,html,css&theme=dark)](https://skillicons.dev)
+
+### Databases & services
+
+[![Services](https://skillicons.dev/icons?i=postgres,redis,mongodb,nginx,cloudflare&theme=dark)](https://skillicons.dev)
+
+![Valkey](https://img.shields.io/badge/Valkey-0D1117?style=flat-square&logo=valkey&logoColor=58A6FF)
+
+### Development & design tools
+
+[![Tools](https://skillicons.dev/icons?i=vscode,git,figma,bash,powershell,postman&theme=dark)](https://skillicons.dev)
+
+## Beyond the code
+
+My homelab is where I experiment, learn and put new
+technologies into practice.
+
+| Area | Technologies |
+| :--- | :--- |
+| Virtualization | Proxmox VE |
+| Container orchestration | Kubernetes, K3s, Rancher |
+| Automation | Ansible, Helm, CI/CD |
+| Database infrastructure | PostgreSQL, CloudNativePG, Valkey |
+| Identity & access | Authentik, OIDC, LDAP |
+| Networking | OPNsense, HAProxy, UniFi |
+| Monitoring | Metrics, logging and observability |
+
+## GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Lucas-Gruber&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&include_all_commits=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lucas-Gruber&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
+
+<img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Lucas-Gruber&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FFFFFF&area=true&area_color=1F6FEB&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Always building. Always learning.
+
+<sub>Made with curiosity, coffee and probably too many containers.</sub>
+
+<br />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:163353,100:1F6FEB&height=100&section=footer" />
+
+</div>
